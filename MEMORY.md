@@ -53,4 +53,4 @@
 - NOT verified against the real ntfy.sh, unpkg or OSM tiles (blocked from the container). First real test is on the phones.
 
 ## 2027-01-01: Own repository
-- Moved out of the `farazfarid/misc` repo (branch `movie-park-waits`), which is private now. New URL: https://farazfarid.github.io/movie-park-waits/. The old URL no longer works, so old group invite links need to be sent again.
+- Moved out of the `farazfarid/misc` repo (branch `movie-park-waits`), which is private now. New URL: https://farazfarid.github.io/movie-park-waits/. The old URL redirects here (incl. `#g=` invite links) through a small page on the gh-pages branch of `misc`.
