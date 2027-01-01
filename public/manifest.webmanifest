@@ -1,0 +1,9 @@
+{
+  "name": "Movie Park Waits",
+  "short_name": "MP Waits",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#120c10",
+  "theme_color": "#120c10",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
